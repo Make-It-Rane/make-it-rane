@@ -34,9 +34,11 @@ If, by the time you read this, Serato DJ Pro has re-added support for these devi
 4. Launch **Make It Rane.app**. The first time, it will ask you to approve the app, as it is an ad-hoc signed app downloaded off the internet. You may need to go to your System Settings and approve it within `System Settings > Privacy & Security`. You only need to do this once.
 5. It will launch Serato for you, with the Rane devices enabled.
 
-## Important notes
+## Important notes / How to report bugs
 
 The SL2, SL3 and SL4 community drivers are well tested, but the Sixty-series ones are not. *If you find any features which do not work, I would be most pleased to receive a bug report through a GitHub issue on this project*. It's important to me to make these work well. Issues may include MIDI functionality (such as Flex FX buttons etc) not working as you'd expect.
 
 Please test and feedback - I'd love to know if it works properly for you.
+
+When submitting an issue, please include the log file from your home directory. It will be in `~/Library/Logs/make-it-rane/make-it-rane.log` . You can open this folder from Finder with `⌘G` and pasting `~/Library/Logs/make-it-rane/` 
 
