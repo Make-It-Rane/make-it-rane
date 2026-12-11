@@ -30,7 +30,7 @@ If, by the time you read this, Serato DJ Pro has re-added support for these devi
   * Sixty-One, Sixty-Two, Sixty-Four, Sixty-Eight https://github.com/ben-xo/Rane-SL2-SL3-SL4-Sixty-macOS-ARM-Driver
 2. Download Make It Rane and unzip it
 3. Move **Make It Rane.app** into Applications, where your **Serato DJ Pro.app** lives.
-4. Launch **Make It Rane.app**. The first time, it will ask you to approve the app, as it is unsigned. You may need to go to your System Settings and approve the app within the Security Exceptions. You only need to do this once.
+4. Launch **Make It Rane.app**. The first time, it will ask you to approve the app, as it is an ad-hoc signed app downloaded off the internet. You may need to go to your System Settings and approve it within `System Settings > Privacy & Security`. You only need to do this once.
 5. It will launch Serato for you, with the Rane devices enabled.
 
 ## Important notes
