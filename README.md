@@ -1,2 +1,37 @@
-# make-it-rane
+# Make It Rane
 Re-enable Rane SL2, SL3, SL4, Sixty-One, Sixty-Two, Sixty-Four and Sixty-Eight on Serato 4.x and 5.x
+
+## Who is this for
+This project is for owners of legacy Rane DVS soundcards the SL2, SL3 and SL4, and the legacy DVS-enabled mixers the Rane 61, 62, 64 and 68, who want to use those devices with a modern version of Serato (4.x or 5.x) on a modern Mac (running e.g. macOS Golden Gate 27) with an M1+ or similar CPU.
+
+## Why does this project exist
+Rane was acquired by InMusic in ____ and retired the SL2-SL4 and Rane 61-68 in ____. Serato officially dropped support for those devices after Serato DJ Pro 2.5.5, back in ____.
+
+The official Rane drivers for those devices are Intel only Kernel Extensions and do not work after macOS ____, so Serato removed support for them.
+
+However, the recently released community drivers for the devices above enable them to be used as soundcards again on a moden macOS. This project re-enables support for the devices when you have the community drivers installed.
+
+## Do I actually need this?
+
+Without the community drivers, you do not need this if you run macOS ____ on an Intel Mac, and are happy using Serato DJ Pro 2.5.5.
+
+With the community drivers, you do not need this if you run any macOS up to and including Golden Gate 27, and are happy using Serato DJ Pro 2.5.5 under Rosetta. However, Rosetta support is going away in macOS 28, in late 2027.
+
+## How do I use it
+
+1. Download and install the latest community drivers for your device:
+  * SL2 https://github.com/pepeleedj/Rane-SL2-macOS-ARM-Driver
+  * SL3 https://github.com/pepeleedj/Rane-SL3-macOS-ARM-Driver
+  * SL4 https://github.com/pepeleedj/Rane-SL4-macOS-ARM-Driver
+  * Sixty-One, Sixty-Two, Sixty-Four, Sixty-Eight https://github.com/ben-xo/Rane-SL2-SL3-SL4-Sixty-macOS-ARM-Driver
+2. Download Make It Rane and unzip it
+3. Move **Make It Rane.app** into Applications, where your **Serato DJ Pro.app** lives.
+4. Launch **Make It Rane.app**. The first time, it will ask you to approve the app, as it is unsigned. You may need to go to your System Settings and approve the app within the Security Exceptions. You only need to do this once.
+5. It will launch Serato for you, with the Rane devices enabled.
+
+## Important notes
+
+The SL2, SL3 and SL4 community drivers are well tested, but the Sixty-series ones are not. *If you find any features which do not work, I would be most pleased to receive a bug report through a GitHub issue on this project*. It's important to me to make these work well. Issues may include MIDI functionality (such as Flex FX buttons etc) not working as you'd expect.
+
+Please test and feedback - I'd love to know if it works properly for you.
+
