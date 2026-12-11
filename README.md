@@ -2,7 +2,7 @@
 Re-enable Rane SL2, SL3, SL4, Sixty-One, Sixty-Two, Sixty-Four and Sixty-Eight on Serato 4.x and 5.x
 
 ## Who is this for
-This project is for owners of legacy Rane DVS soundcards the SL2, SL3 and SL4, and the legacy DVS-enabled mixers the Rane 61, 62, 64 and 68, who want to use those devices with a modern version of Serato (4.x or 5.x) on a modern Mac (running e.g. macOS Golden Gate 27) with an M1+ or similar CPU.
+This project is for owners of legacy Rane DVS soundcards the SL2, SL3 and SL4, and the legacy DVS-enabled mixers the Rane 61, 62, 64 and 68, who want to use those devices with a modern version of Serato (4.x or 5.x) on a modern Mac (running e.g. macOS Golden Gate 27) with an Apple Silicon (M1+ or similar) CPU.
 
 ## Why does this project exist
 Rane was acquired by InMusic in 2016 and the SL2-SL4 and Rane 61-68 were retired around 2018. Serato officially dropped support for those devices after Serato DJ Pro 2.5.5, back in 2021.
