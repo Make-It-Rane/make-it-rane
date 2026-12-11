@@ -17,6 +17,8 @@ Without the community drivers, you do not need this if you run macOS ____ on an 
 
 With the community drivers, you do not need this if you run any macOS up to and including Golden Gate 27, and are happy using Serato DJ Pro 2.5.5 under Rosetta. However, Rosetta support is going away in macOS 28, in late 2027.
 
+If you run a different DJ software than Serato, such as Mixxx, the community drivers are all you need.
+
 ## How do I use it
 
 1. Download and install the latest community drivers for your device:
