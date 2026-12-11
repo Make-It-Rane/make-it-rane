@@ -13,11 +13,13 @@ However, the recently released community drivers enable all of those devices to 
 
 ## Do I actually need this?
 
-Without the community drivers, you do not need this if you run macOS ____ on an Intel Mac, and are happy using Serato DJ Pro 2.5.5.
+**Without** the community drivers, you do not need this if you run macOS 10.15 Cataline (for the SL2-4) or maxOS 10.14 Mojave (for the Sixty-series) on an Intel Mac, and are happy using Serato DJ Pro 2.5.5. Neither of those versions of macOS are supported by Apple any longer.
 
-With the community drivers, you do not need this if you run any macOS up to and including Golden Gate 27, and are happy using Serato DJ Pro 2.5.5 under Rosetta. However, Rosetta support is going away in macOS 28, in late 2027.
+**With** the community drivers, you do not need this if are happy using Serato DJ Pro 2.5.5 under Rosetta (as it's an Intel only app). However, *Rosetta support is going away in macOS 28*, in late 2027.
 
 If you run a different DJ software than Serato, such as Mixxx, the community drivers are all you need.
+
+If, by the time you read this, Serato DJ Pro has re-added support for these devices using the community drivers, then you do not need this.
 
 ## How do I use it
 
