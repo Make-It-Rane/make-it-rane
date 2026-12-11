@@ -28,6 +28,7 @@ If, by the time you read this, Serato DJ Pro has re-added support for these devi
   * SL3 https://github.com/pepeleedj/Rane-SL3-macOS-ARM-Driver
   * SL4 https://github.com/pepeleedj/Rane-SL4-macOS-ARM-Driver
   * Sixty-One, Sixty-Two, Sixty-Four, Sixty-Eight https://github.com/ben-xo/Rane-SL2-SL3-SL4-Sixty-macOS-ARM-Driver
+  * These drivers will enable your device for use as a soundcard - try it out!
 2. Download Make It Rane and unzip it (download from https://github.com/Make-It-Rane/make-it-rane/releases)
 3. Move **Make It Rane.app** into Applications, where your **Serato DJ Pro.app** lives.
 4. Launch **Make It Rane.app**. The first time, it will ask you to approve the app, as it is an ad-hoc signed app downloaded off the internet. You may need to go to your System Settings and approve it within `System Settings > Privacy & Security`. You only need to do this once.
