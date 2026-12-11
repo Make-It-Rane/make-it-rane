@@ -13,7 +13,7 @@ However, the recently released community drivers enable all of those devices to 
 
 ## Do I actually need this?
 
-**Without** the community drivers, you do not need this if you run macOS 10.15 Cataline (for the SL2-4) or maxOS 10.14 Mojave (for the Sixty-series) on an Intel Mac, and are happy using Serato DJ Pro 2.5.5. Neither of those versions of macOS are supported by Apple any longer.
+**Without** the community drivers, you do not need this if you run macOS 10.15 Cataline (for the SL2-4) or macOS 10.14 Mojave (for the Sixty-series) on an Intel Mac, and are happy using Serato DJ Pro 2.5.5. Neither of those versions of macOS are supported by Apple any longer.
 
 **With** the community drivers, you do not need this if are happy using Serato DJ Pro 2.5.5 under Rosetta (as it's an Intel only app). However, *Rosetta support is going away in macOS 28*, in late 2027.
 
